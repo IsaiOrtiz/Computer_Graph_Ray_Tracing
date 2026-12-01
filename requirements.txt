@@ -1,3 +1,5 @@
 numpy
 Pillow
 pytest
+pygame-ce
+PyOpenGL

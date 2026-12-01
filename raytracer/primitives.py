@@ -63,3 +63,4 @@ class Plane:
 
     def normal_at(self, points):
         return np.broadcast_to(self.normal, points.shape).copy()
+

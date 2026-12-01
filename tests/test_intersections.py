@@ -48,3 +48,4 @@ def test_central_ray_points_to_look_at():
     cam = Camera((0, 0, 5), (0, 0, 0))
     _, dirs = cam.generate_rays(3, 3)
     assert np.allclose(dirs[4], [0, 0, -1])
+
