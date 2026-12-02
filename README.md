@@ -64,7 +64,6 @@ python -m pytest
 | `tests/` | pruebas de intersección, cámara y reflexión |
 
 ## Uso de herramientas de IA
-Completar según la rúbrica: herramienta usada, para qué, y qué contribuciones fueron propias.
-
+Se hizo use de la IA para el desarrollo del motor y para diseno de los objetos. 
 ## Referencias
 Shirley y Morley, *Realistic Ray Tracing*; Foley et al., *Computer Graphics: Principles and Practice*; Phong (1975).
